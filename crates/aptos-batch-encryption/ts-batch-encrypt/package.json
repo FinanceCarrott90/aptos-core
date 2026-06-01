@@ -58,7 +58,7 @@
     "tsdown": "^0.15.0",
     "tsx": "^4.20.6",
     "typescript": "^5.9.2",
-    "vitest": "^3.2.4"
+    "vitest": "^4.1.0"
   },
   "dependencies": {
     "@aptos-labs/ts-sdk": "^5.1.1",
